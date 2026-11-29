@@ -31,7 +31,7 @@ step with what the extension actually does: the store reviews the listing agains
 ```text
 Ever watch a chess game and wonder why they played that move, or why the move you had in mind wouldn't work? The best way to find out is to try it yourself.
 
-Chess Position Explorer turns any chess board on your screen into a position you can explore. Screenshot a video, a website, an article or a puzzle, and the board is read into an editor in seconds. From there, test your own ideas until your question is answered, instead of skipping it because it's too tedious to set up.
+Chess Position Explorer turns any chess board on your screen into a position you can explore. Screenshot a video, a website, an article or a puzzle, and the board is read into an editor in seconds. From there, test your own ideas until your question is answered, and you won't ever have to skip it because it's too tedious to set up.
 
 EXPLORE IN BRANCHES, NOT JUST ONE LINE
 Found two moves that both look good? Wondering why Stockfish played one move and not another? Try them all. Every idea becomes its own branch, and the extension keeps track of every branch and position for you. Keep as many variations as you like, switch between them in one click, and make any of them the main line. You spend your time thinking about chess, not managing the board.

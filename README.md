@@ -180,7 +180,7 @@ _Exactly what the model sees: the 64 tiles, each 32 × 32 (shown at twice the si
 **The model** is a compact VGG-style CNN with 61,069 parameters. For each tile, it gives
 the probability of 13 classes: empty, or one of the six white or six black pieces. It
 was trained on synthetic boards generated from many piece sets and board themes. On its
-synthetic test set, 99.36% of tiles are classified correctly, and 83.47% of whole boards
+synthetic test set, 99.78% of tiles are classified correctly, and 93.68% of whole boards
 are entirely correct (a board is only right if all 64 squares are).
 
 It runs in the browser with ONNX Runtime Web (WebAssembly). The runtime and the 250 kB
@@ -189,8 +189,8 @@ model are loaded the first time and then reused; reading a board takes about 40 
 ![An 8 by 8 board diagram showing the predicted piece on each square as a letter, with the model's confidence under it.](docs/images/recognized.svg)
 
 _The model's reading of the test screenshot, with its confidence on each square
-(uppercase is White, lowercase Black, a dot is empty). All 64 squares are right. It's
-least sure about empty squares, at 68–84%, against 93–99% for the pieces._
+(uppercase is White, lowercase Black, a dot is empty). All 64 squares are right, each
+with a confidence of 95–97%._
 
 More detail is in [docs/vision/recognition.md](docs/vision/recognition.md).
 

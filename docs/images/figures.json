@@ -24,9 +24,9 @@
     "x": 12,
     "y": 22
   },
-  "locateMs": 147,
+  "locateMs": 164,
   "recognition": {
     "correct": 64,
-    "lowestConfidence": 0.6848114132881165
+    "lowestConfidence": 0.9465357661247253
   }
 }
