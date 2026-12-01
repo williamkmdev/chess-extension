@@ -12,6 +12,8 @@ This README explains what we built and why, and then how it works, in particular
 two computer-vision steps that turn a screenshot into a position: **finding the board**
 and **reading the pieces**.
 
+Live at: https://chromewebstore.google.com/detail/chess-video-position-expl/ckmhnojliebijkdpfciooihlhlcdgdif
+
 ## Why we made this
 
 You're watching a game and wonder why the player chose that move, or why the move you

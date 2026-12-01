@@ -1,6 +1,6 @@
 {
   "name": "chess-video-position-explorer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Chrome extension for exploring chess positions captured from videos.",
   "license": "GPL-3.0-or-later",
